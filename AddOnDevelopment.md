@@ -12,7 +12,7 @@ For help with that see:
   * [ZAP Add-ons](http://code.google.com/p/zaproxy/wiki/ZapAddOns)
   * [ZAP Internal Details](http://code.google.com/p/zaproxy/wiki/InternalDetails)
 
-## [Alpha version](AddOnsAlpha.md) ##
+## [Alpha version](AddOnsAlpha) ##
 Once you have something you would like to publish you will need commit access to this project. If you dont already have it then ask on the [ZAP developer group](http://groups.google.com/group/zaproxy-develop) giving us a brief overview of your add-on
 
 You should then add your code to the [alpha branch](https://code.google.com/p/zap-extensions/source/browse/#svn%2Fbranches%2Falpha)
@@ -27,7 +27,7 @@ As long as it passes those criteria then it will be released and available to in
 
 You may continue to develop your extension while its in the alpha branch. If and when you would like another alpha version published let us know via the [dev group](http://groups.google.com/group/zaproxy-develop) - this will _not_ happen automatically.
 
-## [Beta version](AddOnsBeta.md) ##
+## [Beta version](AddOnsBeta) ##
 There are additional [requirements](AddOnsBeta.md) for add-ons to achieve beta status.
 
 If and when you think your add-on is ready to move to beta status then let us know via the [dev group](http://groups.google.com/group/zaproxy-develop)
@@ -36,8 +36,8 @@ It will then be reviewed, and when it has passed the review you will be able to 
 
 Again, let us know when it is ready to be published (and republished if relevant).
 
-## [Release version](AddOnsRelease.md) ##
-Again, ther are additional [requirements](AddOnsRelease.md) for add-ons to achieve release status.
+## [Release version](AddOnsRelease) ##
+Again, ther are additional [requirements](AddOnsRelease) for add-ons to achieve release status.
 
 If and when you think your add-on is ready to move to release status then let us know via the [dev group](http://groups.google.com/group/zaproxy-develop)
 
