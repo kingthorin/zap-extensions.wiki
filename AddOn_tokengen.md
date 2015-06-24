@@ -2,4 +2,4 @@
 
 Allows you to generate and analyze pseudo random tokens, such as those used for session handling or CSRF protection.
 
-![Image](https://raw.githubusercontent.com/wiki/zaproxy/zap-extensions/ZapTokenGen.png)
+![Token Generation](https://github.com/zaproxy/zap-extensions/wiki/images/ZapTokenGen.png)

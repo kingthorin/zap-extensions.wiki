@@ -9,6 +9,6 @@ They will typically:
   * Have no known significant issues
   * Be fully internationalised
   * Support dynamic loading and unloading
-  * Mostly conform the to [ZAP development rules and guidelines](http://code.google.com/p/zaproxy/wiki/DevGuidelines)
-  * Ideally have a zap-extensions wiki page (eg [Script Console](AddOn_scripts.md))
+  * Mostly conform the to [ZAP development rules and guidelines](https://github.com/zaproxy/zaproxy/wiki/DevGuidelines)
+  * Ideally have a zap-extensions wiki page (eg [Script Console](AddOn_scripts))
   * Active scan rules will correctly check the isStop() method so that they dont hang

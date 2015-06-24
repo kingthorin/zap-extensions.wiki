@@ -8,5 +8,5 @@ They will typically:
   * Be fully internationalised
   * Include an integrated help file
   * Support dynamic loading and unloading
-  * Fully conform the to [ZAP development rules and guidelines](http://code.google.com/p/zaproxy/wiki/DevGuidelines)
-  * Have a zap-extensions wiki page (eg [Script Console](AddOn_scripts.md))
+  * Fully conform the to [ZAP development rules and guidelines](https://github.com/zaproxy/zaproxy/wiki/DevGuidelines)
+  * Have a zap-extensions wiki page (eg [Script Console](AddOn_scripts))
