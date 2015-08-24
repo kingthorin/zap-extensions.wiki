@@ -6,6 +6,10 @@ The following beta quality active scan rules are included in this add-on:
 
 Scans for commonly-named backup copies of files on the web server, which may reveal sensitive information
 
+## Buffer Overflow ##
+
+Looks for indicators of buffer overflows in compiled code. It does this by putting out large strings of input text and look for code crash and abnormal session closure.
+
 ## Cross-Domain Misconfiguration ##
 
 Checks if the web server is configured to allow Cross Domain access, from a malicious third party service, for instance. Currently checks for wildcards in Adobe's crossdomain.xml, and in SilverLight's clientaccesspolicy.xml.
