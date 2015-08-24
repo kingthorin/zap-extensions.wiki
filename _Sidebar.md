@@ -27,6 +27,7 @@
   * [Add-ons: Alpha](AddOnsAlpha)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/ascan-alpha.png) [Active Scan Rules - alpha](HelpAddonsAscanrulesAlphaAscanalpha)
     * [Browser View](HelpAddonsBrowserViewBrowserView)
+    * [DOM XSS Active Scan Rule](HelpAddonsDomxssDomxss)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/pscan-alpha.png) [Passive Scan Rules - alpha](HelpAddonsPscanrulesAlphaPscanalpha)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/html5_connectivity_16x16.png) Server-Sent Events
       * [Introduction](HelpAddonsSseIntroduction)
