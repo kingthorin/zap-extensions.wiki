@@ -1,6 +1,6 @@
 # Fuzzdb files #
 
-[Fuzzdb](https://code.google.com/p/fuzzdb/) is an open source collection of
+[Fuzzdb](https://github.com/fuzzdb-project/fuzzdb) is an open source collection of
   * Predictable Resource Locations
   * Attack patterns
   * Response Analysis
