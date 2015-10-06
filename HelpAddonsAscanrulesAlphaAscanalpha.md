@@ -35,7 +35,3 @@ Uses Git source code repository metadata to scan for files containing source cod
 ## HTTPS As HTTP Scanner ##
 
 This active scanner attempts to access content that was originally accessed via HTTPS (SSL/TLS) via HTTP.
-
-## User Agent Fuzzer ##
-
-This active scanner checks for differences in response based on fuzzed User Agent (eg. mobile sites, access as a Search Engine Crawler). The scanner compares the response statuscode and the hashcode of the response body with the original response.
