@@ -4,11 +4,7 @@ The following beta quality active scan rules are included in this add-on:
 
 ## Backup File Disclosure ##
 
-Scans for commonly-named backup copies of files on the web server, which may reveal sensitive information
-
-## Buffer Overflow ##
-
-Looks for indicators of buffer overflows in compiled code. It does this by putting out large strings of input text and look for code crash and abnormal session closure.
+Scans for commonly-named backup copies of files on the web server, which may reveal sensitive information.
 
 ## Cross-Domain Misconfiguration ##
 
@@ -25,10 +21,6 @@ Detects if the web server is vulnerable to the Heartbleed OpenSSL Vulnerability,
 ## Insecure HTTP Method ##
 
 Detects (and exploits, depending on the scan settings) known insecure HTTP methods enabled for the URL.
-
-## LDAP Injection ##
-
-LDAP Injection may be possible. It may be possible for an attacker to bypass authentication controls, and to view and modify arbitrary data in the LDAP directory.
 
 ## Remote Code Execution - CVE-2012-1823 ##
 
