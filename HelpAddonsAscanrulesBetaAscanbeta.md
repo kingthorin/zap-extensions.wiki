@@ -1,4 +1,4 @@
-# Active Scan Rules - beta #
+# Active Scan Rules - Beta #
 
 The following beta quality active scan rules are included in this add-on:
 
@@ -12,15 +12,31 @@ Checks if the web server is configured to allow Cross Domain access, from a mali
 
 ## CSRF Token ##
 
+Scans for the existence of anti-CSRF tokens. Alerts on requests which do not appear to contain anti-CSRF tokens.
+
+## Expression Language Injection ##
+
+Checks if the web application is subject to Expression Language (EL) injection attacks, which occur when an application fails to sufficiently neutralize special elements that could modify the intended EL statement before it is executed.
+
 ## Heartbleed OpenSSL Vulnerability ##
 
-Detects if the web server is vulnerable to the Heartbleed OpenSSL Vulnerability, by exploiting it.
+Detects if the web server is vulnerable to the Heartbleed OpenSSL Vulnerability, by exploiting it. For further details refer to CVE-2014-0160.
 
-## HPP ##
+## HTTP Parameter Pollution (HPP) ##
+
+Supplying duplicate or numerous HTTP parameters with the same name may cause an application or website to interpret values in unintended ways. By leveraging these effects, a malicious individual may be able to bypass input validation, trigger errors or modify internal variable values. There are difference in treatment of duplicate parameters impacting both clients (browsers) and servers.
 
 ## Insecure HTTP Method ##
 
 Detects (and exploits, depending on the scan settings) known insecure HTTP methods enabled for the URL.
+
+## Integer Overflow Error ##
+
+Looks for indicators of integer overflows in compiled code that causes the web server to crash. It does this by putting out multiple strings of integers designed to try and stimulate bad responses.
+
+## Padding Oracle ##
+
+This scanner attempts to manipulate the padding of encrypted strings to trigger an error response indicating a likely padding oracle vulnerability. Such a vulnerability can affect any application or framework that uses encryption improperly, such as some versions of ASP.net, Java Server Faces, and Mono.
 
 ## Remote Code Execution - CVE-2012-1823 ##
 
@@ -47,32 +63,46 @@ Uses Subversion source code repository metadata to scan for files containing sou
 
 Exploit the presence of an unprotected /WEB-INF folder to download and decompile Java classes, to disclose Java source code.
 
-## SQL Injection - Hypersonic, time based ##
+## SQL Injection - Hypersonic (Time Based) ##
 
 This scanner uses Hypersonic-specific SQL syntax to attempt to induce time delays in the SQL statement called by the page.
 If the unmodified query is not affected by a time delay, and the modified query's delay can be controlled, it is indicative of a time-based SQL Injection vulnerability in a Hypersonic SQL database.
-This scanner is time sensitive, and should only be used in an attempt find find stubborn and un-obvious SQL injection vulnerabilities in a suspected Hypersonic database.
+This scanner is time sensitive, and should only be used in an attempt to find stubborn and un-obvious SQL injection vulnerabilities in a suspected Hypersonic database.
 For this reason, the number of active scan threads should be set to the minimum when using this scanner, to minimise load on the web server, application server, and database, in order to avoid false positives caused by load delays rather than by SQL injection delays.
 The scanner tests only for time-based SQL injection vulnerabilities.
 
-## SQL Injection - MySQL, time based ##
+## SQL Injection - MySQL (Time Based) ##
 
-Similar to the Hypersonic scanner, but specific to the MySQL RDBMS and SQL syntax.
+This scanner uses MySQL-specific SQL syntax to attempt to induce time delays in the SQL statement called by the page.
+If the unmodified query is not affected by a time delay, and the modified query's delay can be controlled, it is indicative of a time-based SQL Injection vulnerability in a MySQL database.
+This scanner is time sensitive, and should only be used in an attempt to find stubborn and un-obvious SQL injection vulnerabilities in a suspected MySQL database.
+For this reason, the number of active scan threads should be set to the minimum when using this scanner, to minimise load on the web server, application server, and database, in order to avoid false positives caused by load delays rather than by SQL injection delays.
+The scanner tests only for time-based SQL injection vulnerabilities.
 
-## SQL Injection - Oracle, time based ##
+## SQL Injection - Oracle (Time Based) ##
 
-Similar to the Hypersonic scanner, but specific to the Oracle RDBMS and SQL syntax.
+This scanner uses Oracle-specific SQL syntax to attempt to induce time delays in the SQL statement called by the page.
+If the unmodified query is not affected by a time delay, and the modified query's delay can be controlled, it is indicative of a time-based SQL Injection vulnerability in a Oracle SQL database.
+This scanner is time sensitive, and should only be used in an attempt to find stubborn and un-obvious SQL injection vulnerabilities in a suspected Oracle database.
+For this reason, the number of active scan threads should be set to the minimum when using this scanner, to minimise load on the web server, application server, and database, in order to avoid false positives caused by load delays rather than by SQL injection delays.
+The scanner tests only for time-based SQL injection vulnerabilities.
 
-## SQL Injection - Postgresql, time based ##
+## SQL Injection - PostgreSQL (Time Based) ##
 
-Similar to the Hypersonic scanner, but specific to the PostgreSQL RDBMS and SQL syntax.
+This scanner uses PostgreSQL-specific SQL syntax to attempt to induce time delays in the SQL statement called by the page.
+If the unmodified query is not affected by a time delay, and the modified query's delay can be controlled, it is indicative of a time-based SQL Injection vulnerability in a PostgreSQL database.
+This scanner is time sensitive, and should only be used in an attempt to find stubborn and un-obvious SQL injection vulnerabilities in a suspected PostgreSQL database.
+For this reason, the number of active scan threads should be set to the minimum when using this scanner, to minimise load on the web server, application server, and database, in order to avoid false positives caused by load delays rather than by SQL injection delays.
+The scanner tests only for time-based SQL injection vulnerabilities.
 
 ## Username Enumeration ##
 
-It may be possible to enumerate usernames, based on differing HTTP responses when valid and invalid usernames are provided. This would greatly increase the probability of success of password brute-forcing attacks against the system. Note that false positives may sometimes be minimised by increasing the 'Attack Strength' Option in ZAP. Please manually check the 'Other Info' field to confirm if this is actually an issue.
+It may be possible to enumerate usernames, based on differing HTTP responses when valid and invalid usernames are provided. This would greatly increase the probability of success of password brute-forcing attacks against the system. Note that false positives may sometimes be minimised by increasing the 'Attack Strength' Option in ZAP. Please manually check the 'Other Info' field to confirm if this is actually an issue. This scanner is skipped if there are no contexts defined that use Form-based Authentication, and only runs against the URL identified as the login URL of a context.
 
-## Xpath Injection ##
+## XPath Injection ##
+
+As described by OWASP: "XPath Injection attacks occur when a web site uses user-supplied information to construct an XPath query for XML data. By sending intentionally malformed information into the web site, an attacker can find out how the XML data is structured, or access data that he may not normally have access to. He may even be able to elevate his privileges on the web site if the XML data is being used for authentication (such as an XML based user file) or authorization." This scanner attempts to identify such weaknesses.
 
 ## XXE ##
 
-## Padding Oracle ##
+This component attempts to identify applications which are subject to XML eXternal Entity (XXE) attacks. Applications which parse XML input may be subject to XXE when weakly or poorly configured parsers handle XML input containing reference to an external entity such as a local file, HTTP requests to internal or tertiary systems, etc.
