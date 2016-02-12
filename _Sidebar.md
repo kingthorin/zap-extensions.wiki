@@ -30,6 +30,7 @@
       * [Tab](HelpAddonsAccessControlTab)
       * [Context Options](HelpAddonsAccessControlContextOptions)
     * [Browser View](HelpAddonsBrowserViewBrowserView)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/script-share.png) [Community Scripts](HelpAddonsCommunityScriptsCommunityScripts)
     * [Context Alert Filters](HelpAddonsAlertFiltersAlertFilter)
     * [Custom Report](HelpAddonsCustomreportCustomreport)
     * [DOM XSS Active Scan Rule](HelpAddonsDomxssDomxss)
