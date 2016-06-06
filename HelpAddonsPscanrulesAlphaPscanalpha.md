@@ -18,7 +18,7 @@ Base64 encoded data was disclosed by the application/web server
 
 This checks response headers for the presence of a Content Security Policy header.
 
-## Cookie poisoning ##
+## Cookie Poisoning ##
 
 This check looks at user-supplied input in query string parameters and POST data to identify where cookie parameters might be controlled. This is called a cookie poisoning attack, and becomes exploitable when an attacker can manipulate the cookie in various ways. In some cases this will not be exploitable, however, allowing URL parameters to set cookie values is generally considered a bug.
 
@@ -50,19 +50,17 @@ Various formats are including, including some formats such as MD4, MD5, and SHA\
 
 Passively scans for HTTP header responses that may indicate that the server is vulnerable to the critical HeartBleed OpenSSL vulnerability.
 
-## HTTP to HTTPS insecure transition in form post ##
+## HTTP to HTTPS Insecure Transition in Form Post ##
 
 This check looks for insecure HTTP pages that host HTTPS forms. The issue is that an insecure HTTP page can easily be hijacked through MITM and the secure HTTPS form can be replaced or spoofed.
 
-## HTTPS to HTTP insecure transition in form post ##
+## HTTPS to HTTP Insecure Transition in Form Post ##
 
 This check identifies secure HTTPS pages that host insecure HTTP forms. The issue is that a secure page is transitioning to an insecure page when data is uploaded through a form. The user may think they're submitting data to a secure page when in fact they are not.
 
 ## Insecure Component ##
 
-Passively scans the server response headers and body generator content for product versions, which are then cross-referenced against a list of product versions known to be vulnerable to various CVEs.
-A list of ranked CVEs and CVSS severity scores is output for each product noted to be vulnerable.
-Currently, the following server side products are supported:
+Passively scans the server response headers and body generator content for product versions, which are then cross-referenced against a list of product versions known to be vulnerable to various CVEs. A list of ranked CVEs and CVSS severity scores is output for each product noted to be vulnerable. Currently, the following server side products are supported:
 Apache Tomcat application server (limited functionality due to limited information leakage by Tomcat)
 Apache web server
 mod\_auth\_radius Apache module
@@ -101,7 +99,7 @@ Passively scans for GPS location exposure in images during normal security asses
 
 Note: In order for this plug-in to operate, ZAP must be configured to receive and process images. To do this, go to the ZAP Options panel (Tools → Options), choose Display, and enable the checkbox for "Process images in HTTP requests/responses". In addition, ZAP images cannot be filtered out via the settings "Global Exclude URL" or the Session Properties for "Exclude from Proxy".
 
-## Open redirect ##
+## Open Redirect ##
 
 Open redirects are one of the OWASP 2010 Top Ten vulnerabilities. This check looks at user-supplied input in query string parameters and POST data to identify where open redirects might be possible. Open redirects occur when an application allows user-supplied input (e.g. http://nottrusted.com) to control an offsite redirect. This is generally a pretty accurate way to find where 301 or 302 redirects could be exploited by spammers or phishing attacks
 
@@ -113,27 +111,27 @@ This checks response headers for the presence of a server header that contains v
 
 Application Source Code was disclosed by the web server
 
-## Missing Strict Transport Security Header ##
+## Strict Transport Security Header Scanner ##
 
-This checks HTTPS response headers for the presence of a HTTP Strict Transport Security header.
+This scanner checks HTTPS response headers for the presence of a HTTP Strict Transport Security header (alerts if it is not found). Also checks if the HTTP Strict Transport Security (HSTS) header contains a max-age directive with value 0, which instructs clients to reset the entire HSTS Policy associated with the HSTS Host.
 
 ## Timestamp Disclosure ##
 
 A timestamp was disclosed by the application/web server
 
-## User controllable HTML element attribute (potential XSS) ##
+## User Controllable HTML Element Attribute (Potential XSS) ##
 
 This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
 
-## User controllable charset ##
+## User Controllable Charset ##
 
 This check looks at user-supplied input in query string parameters and POST data to identify where Content-Type or meta tag charset declarations might be user-controlled. Such charset declarations should always be declared by the application. If an attacker can control the response charset, they could manipulate the HTML to perform XSS or other attacks.
 
-## User controllable javascript event (XSS) ##
+## User Controllable Javascript Event (XSS) ##
 
 This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
 
-## User controllable javascript property (XSS) ##
+## User Controllable Javascript Property (XSS) ##
 
 This check looks at user-supplied input in query string parameters and POST data to identify where URL's in certain javascript properties (e.g. createElement src) might becontrolled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
 
@@ -148,3 +146,7 @@ This checks response headers for the presence of X-Backend-Server details.
 ## Big Redirect ##
 
 This check predicts the size of various redirect type responses and generates an alert if the response is greater than the predicted size. A large redirect response may indicate that although a redirect has taken place the page actually contained content (which may reveal sensitive information, PII, etc).
+
+## X-ChromeLogger-Data Header Information Leak ##
+
+This checks response headers for the presence of X-ChromeLogger-Data or X-ChromePhp-Data details.
