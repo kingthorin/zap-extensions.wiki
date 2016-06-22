@@ -16,7 +16,8 @@ Base64 encoded data was disclosed by the application/web server
 
 ## Missing Content Security Policy Header ##
 
-This checks response headers for the presence of a Content Security Policy header.
+This checks HTML response headers for the presence of a Content Security Policy header.
+By default this rule checks for the presence of the "Content-Security-Policy" header, and at the Low threshold also checks for the "X-Content-Security-Policy" and "X-WebKit-CSP" headers.
 
 ## Cookie Poisoning ##
 
