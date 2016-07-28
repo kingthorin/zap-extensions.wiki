@@ -23,6 +23,10 @@ By default this rule checks for the presence of the "Content-Security-Policy" he
 
 This check looks at user-supplied input in query string parameters and POST data to identify where cookie parameters might be controlled. This is called a cookie poisoning attack, and becomes exploitable when an attacker can manipulate the cookie in various ways. In some cases this will not be exploitable, however, allowing URL parameters to set cookie values is generally considered a bug.
 
+## Cookie Without SameSite Attribute ##
+
+This reports any cookies that do not have the SameSite attribute or that do not have a recognised valid value for that attribute.
+
 ## Cross Domain Misconfiguration ##
 
 Passively scan responses for Cross Domain MisConfigurations, which relax the Same Origin Policy in the web browser, for instance.
@@ -114,7 +118,16 @@ Application Source Code was disclosed by the web server
 
 ## Strict Transport Security Header Scanner ##
 
-This scanner checks HTTPS response headers for the presence of a HTTP Strict Transport Security header (alerts if it is not found). Also checks if the HTTP Strict Transport Security (HSTS) header contains a max-age directive with value 0, which instructs clients to reset the entire HSTS Policy associated with the HSTS Host.
+This scanner checks HTTPS responses for the presence of a HTTP Strict Transport Security (HSTS) header and tests for various implementation concerns, alerting if they're found. Alerts generated:
+
+ *  **Strict-Transport-Security Header Not Set:**  If the response is HTTPS and the header is completely missing.
+ *  **Strict-Transport-Security Disabled:**  If the response is HTTPS and the max-age value is set to zero, thus resetting the browser's HSTS information for the site.
+ *  **Strict-Transport-Security Multiple Header Entries (Non-compliant with Spec):**  If the response is HTTPS and there is more than one HSTS header on the response.
+ *  **Strict-Transport-Security Missing Max-Age (Non-compliant with Spec):**  If the response is HTTPS, a HSTS header is specified but the max-age value does not contain a number.
+ *  **Strict-Transport-Security Defined via META (Non-compliant with Spec):**  If the response body includes a META tag which attempts to define HSTS.
+ *  **Strict-Transport-Security Header on Plain HTTP Response:**  If the response is HTTP and the HSTS header is present.
+ *  **Strict-Transport-Security Max-Age Malformed (Non-compliant with Spec):**  If the response is HTTPS and the HSTS header is present, but there are quotes preceding the max-age directive (quotes are allowed around the max-age value, but not around the directive itself).
+ *  **Strict-Transport-Security Malformed Content (Non-compliant with Spec):**  If the response is HTTPS and a HSTS header is present, but there is some unexpected content (such as curly quotes). The expectation is that the content be printable ASCII.
 
 ## Timestamp Disclosure ##
 
