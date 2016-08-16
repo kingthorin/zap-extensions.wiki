@@ -30,6 +30,7 @@
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/accesscontrol.png) [Access Control Testing](HelpAddonsAccessControlConcepts)
       * [Tab](HelpAddonsAccessControlTab)
       * [Context Options](HelpAddonsAccessControlContextOptions)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/chart-lock.png) [Authentication Statistics](HelpAddonsAuthstatsAuthStats)
     * [Browser View](HelpAddonsBrowserViewBrowserView)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/script-share.png) [Community Scripts](HelpAddonsCommunityScriptsCommunityScripts)
     * [Custom Report](HelpAddonsCustomreportCustomreport)
