@@ -13,6 +13,7 @@
     * [Bean Shell](HelpAddonsBeanshellBeanshell)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/flags.png) [Context Alert Filters](HelpAddonsAlertFiltersAlertFilter)
     * [Diff](AddOn_diff)
+    * [Export Report](HelpAddonsExportreportExportreport)
     * [Getting Started Guide](AddOn_gettingStarted)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/python.png) [Python Scripting](HelpAddonsJythonJython)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/pscan-beta.png) [Passive Scan Rules - beta](HelpAddonsPscanrulesBetaPscanbeta)
