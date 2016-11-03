@@ -25,6 +25,8 @@ This review will just be to check basic things like:
   * It doesn't do anything obviously bad
 As long as it passes those criteria then it will be released and available to install from within ZAP.
 
+It is strongly recommended that your add-on provides help which can be integrated into the ZAP Help file. This is invaluable to users and means we can easily include information about your add-on in this wiki. The ZAP team can provide help and assistance with this.
+
 You may continue to develop your extension while its in the alpha branch. If and when you would like another alpha version published let us know via the [dev group](https://groups.google.com/group/zaproxy-develop) - this will _not_ happen automatically.
 
 ## [Beta version](AddOnsBeta) ##
