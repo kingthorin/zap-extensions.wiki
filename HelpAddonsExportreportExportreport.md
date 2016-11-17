@@ -1,32 +1,40 @@
-# Export Report Version 1.0 #
+# Export Report Version 2 #
 
 Report Export module that allows users to customize content and export in a desired format.
 
  *  Created by [JordanGS][].
- *  Minimum Supported Version: Weekly Release ZAP\_D-2016-08-15
- *  Project on [GitHub][]. You can also find a zip of the minimum supported release in the zap-download folder.
+ *  Minimum Supported Version: Weekly Release ZAP\_D-2016-09-05
+ *  Project on [GitHub][]. You can also find a .zip of the minimum supported release in the zap-download folder.
+ *  Supported and incorporated in the [Official OWASP Zed Attack Proxy Jenkins Plugin][].
+
+## Table of Contents ##
+
+ *  ZAP UI
+ *  Command Line
+ *  API Calls
 
 --------------------
 
-## Source Info ##
+## ZAP UI ##
+
+#### Source Info ####
 
 User entered and automatically retrieve data relevant to the report. Hover over each field in the extension for tool tip.
 
  *  Title - Defaults to Session Name
  *  By
  *  For
- *  Scan Date - User entered date of AScan, defaults to current datetime
- *  Report Date - Defaults to current datetime
+ *  Scan Date - User entered date of AScan, defaults to current date-time
+ *  Report Date - Defaults to current date-time
  *  Scan Version - Placeholder for future
  *  Report Version - Defaults to current version of ZAP tool
 
-#### Version 1.0 UI ####
+#### Version 2 UI ####
 
  *  ![Source Info][]
 
---------------------
 
-## Alert Severity ##
+#### Alert Severity ####
 
 Include/Exclude Alerts by Severity.
 
@@ -37,13 +45,12 @@ Include/Exclude Alerts by Severity.
  *  Low
  *  Informational
 
-#### Version 1.0 UI ####
+#### Version 2 UI ####
 
  *  ![Source Info][Source Info 1]
 
---------------------
 
-## Alert Details ##
+#### Alert Details ####
 
 Include/Exclude Details of each Alert.
 
@@ -63,29 +70,29 @@ Include/Exclude Details of each Alert.
  *  Request Body
  *  Response Body
 
-#### Version 1.0 UI ####
+#### Version 2 UI ####
 
  *  ![Source Info][Source Info 2]
 
 --------------------
 
-## File Chooser Dialog ##
+#### File Chooser Dialog ####
 
-The dialog only shows folders and accepted filetypes. The 'Files of Type' drop down list will filter to show only folders and files of the specified extension.
+The dialog only shows folders and accepted file types. The 'Files of Type' drop down list will filter to show only folders and files of the specified extension.
 
 #### Currently Available ####
 
- *  ASCII 1.0 Strict Compliant XHTML Files (\*xhtml)
- *  XML Files (\*xml)
- *  JSON Files (\*json)
+ *  ASCII 1.0 Strict Compliant XHTML Files (.xhtml ![XHTML Icon][])
+ *  XML Files (.xml ![XML Icon][])
+ *  JSON Files (.json ![JSON Icon][])
 
-#### Version 2.0 Milestone ####
+#### Future Milestone ####
 
- *  Bootstrap HTML Files(\*bootstrap.html)
- *  PDF Documents (\*pdf)
- *  Google Documents (\*doc)
+ *  Bootstrap HTML Files(.bootstrap.html ![BOOTSTRAP Icon][])
+ *  PDF Documents (.pdf ![PDF Icon][])
+ *  Google Documents (.doc ![DOC Icon][])
 
-#### Version 1.0 UI ####
+#### Version 2 UI ####
 
  *  Show all accepted files
     
@@ -105,7 +112,7 @@ The dialog only shows folders and accepted filetypes. The 'Files of Type' drop d
 
 The extension can be run from the command line as well and requires the following arguments to be passed in to generate a report.
 
-#### OWASP ZAP Proxy Command Line Options ####
+#### OWASP ZAP Command Line Options ####
 
  *  **-session**: Opens the given session after starting ZAP
  *  **-cmd**: Runs ZAP 'inline', ie without starting the UI or a daemon
@@ -122,14 +129,14 @@ See the [Wiki][] for more details on the natively supported command line options
          *  Saves to the specified file after loading the given session.
      *  **Currently Available**
         
-         *  ASCII 1.0 Strict Compliant XHTML Files (\*xhtml)
-         *  XML Files (\*xml)
-         *  JSON Files (\*json)
-     *  **Version 2.0 Milestone**
+         *  ASCII 1.0 Strict Compliant XHTML Files (.xhtml ![XHTML Icon][])
+         *  XML Files (.xml ![XML Icon][])
+         *  JSON Files (.json ![JSON Icon][])
+     *  **Future Milestone**
         
-         *  Bootstrap HTML Files(\*bootstrap.html)
-         *  PDF Documents (\*pdf)
-         *  Google Documents (\*doc)
+         *  Bootstrap HTML Files(.bootstrap.html ![BOOTSTRAP Icon][])
+         *  PDF Documents (.pdf ![PDF Icon][])
+         *  Google Documents (.doc ![DOC Icon][])
 
 --------------------
  *  **-source\_info**:
@@ -220,13 +227,62 @@ See the [Wiki][] for more details on the natively supported command line options
   3.  execute the following:
      *  zap.bat **-export\_report** "/path/to/save/report.xhtml" **-source\_info** "Vulnerability Report of MyApp.com;JordanGS;Lost Souls;August 15, 2016;August 18, 2016;ZAP\_D-2016-08-15;ZAP\_D-2016-08-15;Lorem ipsum dolor sit amet, pri corpora ancillae adolescens in. Ea usu atomorum tincidunt, ne munere regione has. Ne sea summo tation, et sed nibh nostrum singulis. Nec causae viderer discere eu." **-alert\_severity** "t;t;f;t" **-alert\_details** "t;t;t;t;t;t;f;f;f;f" **-session** "/path/to/existing/session" **-cmd**
 
+--------------------
+
+## API Calls ##
+
+The extension can be accessed with API calls and requires the following arguments to be passed in to generate a report.
+
+The restrictions are the same as those for Command Line above.
+
+#### Usage Example: ####
+
+```Java
+Map<String, String> map = new HashMap<String, String>();
+String API_KEY = "ZAPROXY-PLUGIN"
+String absolutePath = "/path/to/save/report.xhtml";
+String extension = "xhtml";
+String sourceDetails = "Vulnerability Report of MyApp.com;JordanGS;Lost Souls;" +
+    "August 15, 2016;August 18, 2016;ZAP_D-2016-08-15;ZAP_D-2016-08-15;" + 
+    "Lorem ipsum dolor sit amet, pri corpora ancillae adolescens in. Ea " + 
+    "usu atomorum tincidunt, ne munere regione has. Ne sea summo tation, " +
+    "et sed nibh nostrum singulis. Nec causae viderer discere eu.";
+String alertSeverity = "t;t;f;t";
+String alertDetails = "t;t;t;t;t;t;f;f;f;f";
+
+map.put("apikey", API_KEY);
+
+// String representing the absolute path to save destination for the report
+map.put("absolutePath", absolutePath)
+
+// String representing the extension of the report
+map.put("fileExtension", extension);
+
+// String separated by ; for each entry
+map.put("sourceDetails", sourceDetails);
+
+// String separated by ; for each entry
+map.put("alertSeverity", alertSeverity);
+
+//String separated by ; for each entry
+map.put("alertDetails", alertDetails);
+
+ApiResponseElement val = (ApiResponseElement) clientApi.callApi("exportreport", "action", "generate", map);
+```
 
 
 [JordanGS]: https://github.com/JordanGS
 [GitHub]: https://github.com/JordanGS/workspace
+[Official OWASP Zed Attack Proxy Jenkins Plugin]: https://wiki.jenkins-ci.org/display/JENKINS/zap+plugin
 [Source Info]: https://github.com/zaproxy/zap-extensions/wiki/images/SourceInfo.png
 [Source Info 1]: https://github.com/zaproxy/zap-extensions/wiki/images/AlertSeverity.png
 [Source Info 2]: https://github.com/zaproxy/zap-extensions/wiki/images/Alert%20Details.png
+[XHTML Icon]: https://github.com/zaproxy/zap-extensions/wiki/images/html.png
+[XML Icon]: https://github.com/zaproxy/zap-extensions/wiki/images/xml.png
+[JSON Icon]: https://github.com/zaproxy/zap-extensions/wiki/images/json.png
+[BOOTSTRAP Icon]: https://github.com/zaproxy/zap-extensions/wiki/images/bootstrap.png
+[PDF Icon]: https://github.com/zaproxy/zap-extensions/wiki/images/pdf.png
+[DOC Icon]: https://github.com/zaproxy/zap-extensions/wiki/images/doc.png
 [Source Info 3]: https://github.com/zaproxy/zap-extensions/wiki/images/FileChooser.png
 [Source Info 4]: https://github.com/zaproxy/zap-extensions/wiki/images/FileChooserChoices.png
 [Source Info 5]: https://github.com/zaproxy/zap-extensions/wiki/images/FileChooserFilter.png
