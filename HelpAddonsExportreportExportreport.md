@@ -1,4 +1,4 @@
-# Export Report Version 2 #
+# Export Report #
 
 Report Export module that allows users to customize content and export in a desired format.
 
@@ -29,7 +29,7 @@ User entered and automatically retrieve data relevant to the report. Hover over 
  *  Scan Version - Placeholder for future
  *  Report Version - Defaults to current version of ZAP tool
 
-#### Version 2 UI ####
+#### UI ####
 
  *  ![Source Info][]
 
@@ -45,7 +45,7 @@ Include/Exclude Alerts by Severity.
  *  Low
  *  Informational
 
-#### Version 2 UI ####
+#### UI ####
 
  *  ![Source Info][Source Info 1]
 
@@ -70,7 +70,7 @@ Include/Exclude Details of each Alert.
  *  Request Body
  *  Response Body
 
-#### Version 2 UI ####
+#### UI ####
 
  *  ![Source Info][Source Info 2]
 
@@ -92,7 +92,7 @@ The dialog only shows folders and accepted file types. The 'Files of Type' drop 
  *  PDF Documents (.pdf ![PDF Icon][])
  *  Google Documents (.doc ![DOC Icon][])
 
-#### Version 2 UI ####
+#### UI ####
 
  *  Show all accepted files
     
