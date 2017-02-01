@@ -38,6 +38,7 @@
     * [Export Report](HelpAddonsExportreportExportreport)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/ssl-lock.png) [HTTPS Info Add-on](HelpAddonsHttpsinfoHttpsinfo)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/pscan-alpha.png) [Passive Scan Rules - alpha](HelpAddonsPscanrulesAlphaPscanalpha)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/edit-replace.png) [Replacer](HelpAddonsReplacerReplacer)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/026.png) [Revisit](HelpAddonsRevisitRevisit)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/html5_connectivity_16x16.png) Server-Sent Events
       * [Introduction](HelpAddonsSseIntroduction)
