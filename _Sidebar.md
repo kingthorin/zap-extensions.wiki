@@ -36,6 +36,7 @@
     * [Custom Report](HelpAddonsCustomreportCustomreport)
     * [DOM XSS Active Scan Rule](HelpAddonsDomxssDomxss)
     * [Export Report](HelpAddonsExportreportExportreport)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/fhandler.png) [Form Handler](HelpAddonsFormhandlerFormHandlerHelp)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/ssl-lock.png) [HTTPS Info Add-on](HelpAddonsHttpsinfoHttpsinfo)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/pscan-alpha.png) [Passive Scan Rules - alpha](HelpAddonsPscanrulesAlphaPscanalpha)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/edit-replace.png) [Replacer](HelpAddonsReplacerReplacer)
