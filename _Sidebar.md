@@ -38,6 +38,7 @@
     * [Export Report](HelpAddonsExportreportExportreport)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/fhandler.png) [Form Handler](HelpAddonsFormhandlerFormHandlerHelp)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/ssl-lock.png) [HTTPS Info Add-on](HelpAddonsHttpsinfoHttpsinfo)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/openapi.png) [Open API Specification Support](HelpAddonsOpenapiOpenapi)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/pscan-alpha.png) [Passive Scan Rules - alpha](HelpAddonsPscanrulesAlphaPscanalpha)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/edit-replace.png) [Replacer](HelpAddonsReplacerReplacer)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/026.png) [Revisit](HelpAddonsRevisitRevisit)
