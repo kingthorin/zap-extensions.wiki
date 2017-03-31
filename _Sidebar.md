@@ -46,6 +46,7 @@
       * [Introduction](HelpAddonsSseIntroduction)
       * [Tab](HelpAddonsSseTab)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/cake.png) [Simple Example](HelpAddonsSimpleExampleSimple)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/soap.png) [SOAP Scanner](HelpAddonsSoapSoap)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/application-network.png) [SNI Terminator](HelpAddonsSniTerminatorSniTerminator)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/wappalyzer.png) [Technology Detection](HelpAddonsWappalyzerWappalyzer)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/tlsdebug.png) [TLS Debug](HelpAddonsTlsdebugTlsdebug)
