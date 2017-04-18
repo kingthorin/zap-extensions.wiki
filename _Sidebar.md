@@ -32,6 +32,7 @@
       * [Context Options](HelpAddonsAccessControlContextOptions)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/chart-lock.png) [Authentication Statistics](HelpAddonsAuthstatsAuthStats)
     * [Browser View](HelpAddonsBrowserViewBrowserView)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/codedx.png) [Code Dx](HelpAddonsCodedxCodedx)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/script-share.png) [Community Scripts](HelpAddonsCommunityScriptsCommunityScripts)
     * [Custom Report](HelpAddonsCustomreportCustomreport)
     * [DOM XSS Active Scan Rule](HelpAddonsDomxssDomxss)
