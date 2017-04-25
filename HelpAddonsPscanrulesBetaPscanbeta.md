@@ -28,6 +28,7 @@ Cookies can be scoped by domain or path. This check is only concerned with domai
 ## CSRF Countermeasures ##
 
 The CSRFCountermeasures plugin identifies "potential" vulnerabilities with the lack of known CSRF countermeasures in pages with forms.
+Post 2.5.0 you can specify a comma separated list of identifiers in the `rules.csrf.ignorelist` parameter via the Options 'Rule configuration' panel. Any FORMs with a name or ID that matches one of these identifiers will be ignored when scanning for missing Anti-CSRF tokens. Only use this feature to ignore FORMs that you know are safe, for example search forms.
 
 ## Information Disclosure: Debug Errors ##
 
