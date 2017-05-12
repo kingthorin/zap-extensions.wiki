@@ -18,9 +18,13 @@ The following operations are added to the API:
  *  ACTION importFile (file)
  *  ACTION importUrl (url)
 
+The definitions will be imported synchronously and any warnings will be returned.
+
 ## Command Line ##
 
 The following Command Line options are added:
 
  *  \-openapifile <filename> : Import an Open API definition from the specified file name
  *  \-openapiurl <url> : Import an Open API definition from the specified URL
+
+The definitions will be imported synchronously and any warnings will be displayed on the command line.
