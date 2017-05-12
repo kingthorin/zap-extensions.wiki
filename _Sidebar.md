@@ -14,6 +14,7 @@
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/flags.png) [Context Alert Filters](HelpAddonsAlertFiltersAlertFilter)
     * [Diff](AddOn_diff)
     * [Getting Started Guide](AddOn_gettingStarted)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/importUrls.png) [Import URLs](HelpAddonsImporturlsImportUrls)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/python.png) [Python Scripting](HelpAddonsJythonJython)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/pscan-beta.png) [Passive Scan Rules - beta](HelpAddonsPscanrulesBetaPscanbeta)
     * [Plug-n-Hack](AddOn_plugnhack)
