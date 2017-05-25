@@ -19,6 +19,8 @@ Base64 encoded data was disclosed by the application/web server
 This checks HTML response headers for the presence of a Content Security Policy header.
 By default this rule checks for the presence of the "Content-Security-Policy" header, and at the Low threshold also checks for the "X-Content-Security-Policy" and "X-WebKit-CSP" headers.
 
+If a "Content-Security-Policy-Report-Only" header is found on a response an INFO alert is raised. This may represent an enforcement effort that is actively being refined or developed, or one which is only partially implemented.
+
 ## Cookie Poisoning ##
 
 This check looks at user-supplied input in query string parameters and POST data to identify where cookie parameters might be controlled. This is called a cookie poisoning attack, and becomes exploitable when an attacker can manipulate the cookie in various ways. In some cases this will not be exploitable, however, allowing URL parameters to set cookie values is generally considered a bug.
@@ -164,3 +166,7 @@ This check predicts the size of various redirect type responses and generates an
 ## X-ChromeLogger-Data Header Information Leak ##
 
 This checks response headers for the presence of X-ChromeLogger-Data or X-ChromePhp-Data details.
+
+## X-Debug-Token Information Leak ##
+
+This checks response headers for the presence of X-Debug-Token and X-Debug-Token-Link details. Which indicates the use/exposure of Symfony's Profiler. Symfony's Profiler provides access to a significant amount of information of interest to malicious individuals and Security Testers.
