@@ -2,9 +2,19 @@
 
 The following alpha quality active scan rules are included in this add-on:
 
+## Apache Range Header DoS (CVE-2011-3192) ##
+
+Tests to see if the server is vulnerable to the Apache Range Header Denial of Service issue, by requesting eleven (11) different byte ranges. Eleven ranges is one more than is accepted by patched/fixed servers.
+
 ## Cookie Slack Detector ##
 
 Tests cookies to detect if some have no effect on response size when omitted, especially cookies containing the name "session" or "userid"
+
+## ELMAH Scanner ##
+
+Tests to see if the Error Logging Modules and Handlers (elmah.axd) HTTP Module is available. Although this module is handy for developers and other stakeholders it can also leak a significant amount of information which a security analyst or malicious individual may be interested in.
+
+The ELMAH scanner targets Microsoft based technologies: IIS, Windows, ASP, and MSSQL.
 
 ## Example File Active Scanner ##
 
@@ -38,6 +48,10 @@ This active scanner attempts to access content that was originally accessed via 
 
 LDAP Injection may be possible. It may be possible for an attacker to bypass authentication controls, and to view and modify arbitrary data in the LDAP directory.
 
+## SQL Injection - MsSQL ##
+
+This active scanner attempts to inject MsSQL specific sleep commands into parameter values and analyzes the server's response time to see if the sleep is effectively executed on the server (indicating a successful SQL injection attack).
+
 ## Source Code Disclosure - File Inclusion ##
 
 Uses local file inclusion techniques to scan for files containing source code on the web server.
@@ -45,6 +59,12 @@ Uses local file inclusion techniques to scan for files containing source code on
 ## Source Code Disclosure - Git ##
 
 Uses Git source code repository metadata to scan for files containing source code on the web server.
+
+## Trace.axd Scanner ##
+
+Tests to see if Trace Viewer (trace.axd) is available. Although this component is convenient for developers and other stakeholders it can leak a significant amount of information which a security analyst or malicious individual may be interested in.
+
+The trace.axd scanner targets Microsoft based technologies: IIS, Windows, ASP, and MSSQL.
 
 ## User Agent Fuzzer ##
 
