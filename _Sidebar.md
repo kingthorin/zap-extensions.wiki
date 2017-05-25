@@ -47,6 +47,7 @@
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/html5_connectivity_16x16.png) Server-Sent Events
       * [Introduction](HelpAddonsSseIntroduction)
       * [Tab](HelpAddonsSseTab)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/script-sequence.png) [Sequence Scanner](HelpAddonsSequenceSequence)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/cake.png) [Simple Example](HelpAddonsSimpleExampleSimple)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/soap.png) [SOAP Scanner](HelpAddonsSoapSoap)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/application-network.png) [SNI Terminator](HelpAddonsSniTerminatorSniTerminator)
