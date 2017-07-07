@@ -151,6 +151,10 @@ This check looks at user-supplied input in query string parameters and POST data
 
 This check looks at user-supplied input in query string parameters and POST data to identify where URL's in certain javascript properties (e.g. createElement src) might becontrolled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
 
+## Username Hash Found ##
+
+If any context contains defined users this scanner checks all responses for the presence of hashed values representing those usernames. Discovery of any such value may represent an Insecure Direct Object Reference (IDOR) vulnerability. Alerts are only raised as informational items as further manual testing is required in order to confirm and assess impact.
+
 ## X-Powered-By Header Information Leak ##
 
 This checks response headers for the presence of X-Powered-By details.
