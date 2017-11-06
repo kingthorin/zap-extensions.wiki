@@ -110,9 +110,9 @@ Note: In order for this plug-in to operate, ZAP must be configured to receive an
 
 Open redirects are one of the OWASP 2010 Top Ten vulnerabilities. This check looks at user-supplied input in query string parameters and POST data to identify where open redirects might be possible. Open redirects occur when an application allows user-supplied input (e.g. http://nottrusted.com) to control an offsite redirect. This is generally a pretty accurate way to find where 301 or 302 redirects could be exploited by spammers or phishing attacks
 
-## Server Header Version Information Leak ##
+## HTTP Server Response Header Scanner ##
 
-This checks response headers for the presence of a server header that contains version details.
+This checks response headers for the presence of a server header that contains version details. At LOW Threshold will raise an alert based on presence of the header field whether or not a version string is detected.
 
 ## Source Code Disclosure ##
 
@@ -174,3 +174,7 @@ This checks response headers for the presence of X-ChromeLogger-Data or X-Chrome
 ## X-Debug-Token Information Leak ##
 
 This checks response headers for the presence of X-Debug-Token and X-Debug-Token-Link details. Which indicates the use/exposure of Symfony's Profiler. Symfony's Profiler provides access to a significant amount of information of interest to malicious individuals and Security Testers.
+
+## X-AspNet-Version/X-AspNetMvc-Version Header Information Leak ##
+
+This checks response headers for the presence of X-AspNet-Version/X-AspNetMvc-Version details.
