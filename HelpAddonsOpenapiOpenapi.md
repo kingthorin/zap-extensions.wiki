@@ -1,6 +1,6 @@
 # Open API Specification Support #
 
-This add-on allows you to spider and import OpenAPI (Swagger) definitions.
+This add-on allows you to spider and import OpenAPI (Swagger) definitions (versions 1.2 and 2.0).
 
 The add-on will automatically detect any Open API definitions and spider them as long as they are in scope.
 
