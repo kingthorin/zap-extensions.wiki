@@ -10,9 +10,9 @@ Future versions may support other browsers.
 
 The following Attack Strengths are supported, and related directly to the number of attack payloads used:
 
- *  LOW: 2 attack payloads
- *  MEDIUM: 4 attack payloads
- *  HIGH: 6 attack payloads
- *  INSANE: 8 attack payloads
+ *  LOW: 3 attack payloads
+ *  MEDIUM: 5 attack payloads
+ *  HIGH: 7 attack payloads
+ *  INSANE: 9 attack payloads
 
 The rule will only report one DOM XSS vulnerability per node, unless the LOW Alert threshold is used, in which case it will keep trying all of the specified payloads.

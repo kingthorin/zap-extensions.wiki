@@ -26,7 +26,7 @@ Selecting a regex will switch to the 'Search' tab and search through the history
   </tr> 
   <tr> 
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
-   <td><a href="https://github.com/ElbertF/Wappalyzer/" rel="nofollow">https://github.com/ElbertF/Wappalyzer/</a></td> 
+   <td><a href="https://github.com/AliasIO/Wappalyzer" rel="nofollow">https://github.com/AliasIO/Wappalyzer</a></td> 
    <td>The Wappalyzer Repository</td> 
   </tr> 
  </tbody>
