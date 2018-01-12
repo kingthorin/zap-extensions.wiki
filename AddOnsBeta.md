@@ -15,8 +15,8 @@ They will typically:
   * Obey mode settings (both in the desktop and the API)
   * Active scan rules will correctly check the isStop() method so that they dont hang
   * Active Scan rules will conform to the recommended strength settings (where relevant):
-   * Low: up to around 6 requests / param / page
-   * Medium: up to around 12 requests / param / page
-   * High: up to around 24 requests / param / page
-   * Insane: whatever ;)
-   * Page level rules should equate to ~ 6 params (eg up to around 36 requests / page, etc)
+    * Low: up to around 6 requests / param / page
+    * Medium: up to around 12 requests / param / page
+    * High: up to around 24 requests / param / page
+    * Insane: whatever ;)
+    * Page level rules should equate to ~ 6 params (eg up to around 36 requests / page, etc)
