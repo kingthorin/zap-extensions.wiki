@@ -2,7 +2,7 @@
 * [2.0 Add-ons](V2Extensions)
   * [Add-ons: Release](AddOnsRelease)
     * [Active scanner rules](AddOn_ascanrules)
-    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/languages.png) [Core Language Files](HelpAddonsCoreLangCoreLang)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/language.png) [Core Language Files](HelpAddonsCoreLangCoreLang)
     * [Fuzzdb files](AddOn_fuzzdb)
     * [Passive scanner rules](AddOn_pscanrules)
     * [Quick Start](AddOn_quickstart)
