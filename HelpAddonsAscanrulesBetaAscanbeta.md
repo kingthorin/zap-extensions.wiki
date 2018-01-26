@@ -12,7 +12,10 @@ Checks if the web server is configured to allow Cross Domain access, from a mali
 
 ## CSRF Token ##
 
-Scans for the existence of anti-CSRF tokens. Alerts on requests which do not appear to contain anti-CSRF tokens.
+Scans for the existence of Anti-CSRF tokens.
+Alerts on requests which do not appear to contain Anti-CSRF tokens.
+At HIGH alert threshold only scans messages which are in scope.
+Post 2.5.0 you can specify a comma separated list of identifiers in the `rules.csrf.ignorelist` parameter via the Options 'Rule configuration' panel. Any FORMs with a name or ID that matches one of these identifiers will be ignored when scanning for missing Anti-CSRF tokens. Only use this feature to ignore FORMs that you know are safe, for example search forms.
 
 ## Expression Language Injection ##
 
@@ -51,9 +54,12 @@ Session Fixation may be possible. If this issue occurs with a login URL (where t
 This scanner perform 2 attacks to detect servers vulnerable to CVE-2014-6271 aka ShellShock.
 The first is a simple reflected attack and the second is a time based attack.
 
+Post 2.5.0 you can change the length of time used for the attack by changing the `rules.common.sleep` parameter via the Options 'Rule configuration' panel.
+
 ## Source Code Disclosure - CVE-2012-1823 ##
 
 Exploit CVE-2012-1823 to disclose server-side PHP source code on a PHP-CGI based web server.
+Only analyzes responses that are text based (HTML, JS, JSON, XML, etc), in order to avoid false positives which may occur with image or other binary content.
 
 ## Source Code Disclosure - SVN ##
 
@@ -71,6 +77,8 @@ This scanner is time sensitive, and should only be used in an attempt to find st
 For this reason, the number of active scan threads should be set to the minimum when using this scanner, to minimise load on the web server, application server, and database, in order to avoid false positives caused by load delays rather than by SQL injection delays.
 The scanner tests only for time-based SQL injection vulnerabilities.
 
+Post 2.5.0 you can change the length of time used for the attack by changing the `rules.common.sleep` parameter via the Options 'Rule configuration' panel.
+
 ## SQL Injection - MySQL (Time Based) ##
 
 This scanner uses MySQL-specific SQL syntax to attempt to induce time delays in the SQL statement called by the page.
@@ -78,6 +86,8 @@ If the unmodified query is not affected by a time delay, and the modified query'
 This scanner is time sensitive, and should only be used in an attempt to find stubborn and un-obvious SQL injection vulnerabilities in a suspected MySQL database.
 For this reason, the number of active scan threads should be set to the minimum when using this scanner, to minimise load on the web server, application server, and database, in order to avoid false positives caused by load delays rather than by SQL injection delays.
 The scanner tests only for time-based SQL injection vulnerabilities.
+
+Post 2.5.0 you can change the length of time used for the attack by changing the `rules.common.sleep` parameter via the Options 'Rule configuration' panel.
 
 ## SQL Injection - Oracle (Time Based) ##
 
@@ -87,6 +97,8 @@ This scanner is time sensitive, and should only be used in an attempt to find st
 For this reason, the number of active scan threads should be set to the minimum when using this scanner, to minimise load on the web server, application server, and database, in order to avoid false positives caused by load delays rather than by SQL injection delays.
 The scanner tests only for time-based SQL injection vulnerabilities.
 
+Note that this rule does not currently allow you to change the length of time used for the timing attacks due to the way the delay is caused.
+
 ## SQL Injection - PostgreSQL (Time Based) ##
 
 This scanner uses PostgreSQL-specific SQL syntax to attempt to induce time delays in the SQL statement called by the page.
@@ -94,6 +106,8 @@ If the unmodified query is not affected by a time delay, and the modified query'
 This scanner is time sensitive, and should only be used in an attempt to find stubborn and un-obvious SQL injection vulnerabilities in a suspected PostgreSQL database.
 For this reason, the number of active scan threads should be set to the minimum when using this scanner, to minimise load on the web server, application server, and database, in order to avoid false positives caused by load delays rather than by SQL injection delays.
 The scanner tests only for time-based SQL injection vulnerabilities.
+
+Post 2.5.0 you can change the length of time used for the attack by changing the `rules.common.sleep` parameter via the Options 'Rule configuration' panel.
 
 ## Username Enumeration ##
 
@@ -106,3 +120,5 @@ As described by OWASP: "XPath Injection attacks occur when a web site uses user-
 ## XXE ##
 
 This component attempts to identify applications which are subject to XML eXternal Entity (XXE) attacks. Applications which parse XML input may be subject to XXE when weakly or poorly configured parsers handle XML input containing reference to an external entity such as a local file, HTTP requests to internal or tertiary systems, etc.
+
+It requires the Callback extension, so will not work if this extension is disabled or removed. It is also recommended that you test that the Callback extension is correctly configured for your target site. If the target system cannot connect to the Callback Address then some XXE vulnerabilities will not be detected.

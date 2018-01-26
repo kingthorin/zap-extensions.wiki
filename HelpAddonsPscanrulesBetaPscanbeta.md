@@ -28,11 +28,13 @@ Cookies can be scoped by domain or path. This check is only concerned with domai
 ## CSRF Countermeasures ##
 
 The CSRFCountermeasures plugin identifies "potential" vulnerabilities with the lack of known CSRF countermeasures in pages with forms.
+At HIGH alert threshold only scans messages which are in scope.
 Post 2.5.0 you can specify a comma separated list of identifiers in the `rules.csrf.ignorelist` parameter via the Options 'Rule configuration' panel. Any FORMs with a name or ID that matches one of these identifiers will be ignored when scanning for missing Anti-CSRF tokens. Only use this feature to ignore FORMs that you know are safe, for example search forms.
 
 ## Information Disclosure: Debug Errors ##
 
 This passive scanner checks the content of web responses for known Debug Error message fragments. Access to such details may provide a malicious individual with means by which to further abuse the web site. They may also leak data not specifically meant for end user consumption.
+Note: Javascript responses are only assessed at LOW thresehold.
 
 ## Information Disclosure: In URL ##
 
