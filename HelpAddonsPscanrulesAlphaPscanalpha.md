@@ -14,6 +14,11 @@ The application does not use a Message Authentication Code (MAC) to protect the 
 
 Base64 encoded data was disclosed by the application/web server
 
+## Link uses \_blank target ##
+
+This checks to see if any links use a target of "\_blank" without using either keyword "noopener" or "noreferrer", as this will allow target pages to take over the page that opens them.
+By default this rule will ignore all links that are in the same context as the page. At the LOW threshold it will only ignore links that are on the same host.
+
 ## Missing Content Security Policy Header ##
 
 This checks HTML response headers for the presence of a Content Security Policy header.
@@ -100,15 +105,19 @@ TornadoServer web server
 WordPress
 
 
-## Image Location Scanner ##
+## Image Location and Privacy Scanner ##
 
 Passively scans for GPS location exposure in images during normal security assessments of websites. Image Location Scanner assists in situations where end users may post profile images and possibly give away their home location, e.g. a dating site or children's chatroom. A whitepaper on this can be found at http://veggiespam.com/ils/
 
-Note: In order for this plug-in to operate, ZAP must be configured to receive and process images. To do this, go to the ZAP Options panel (Tools → Options), choose Display, and enable the checkbox for "Process images in HTTP requests/responses". In addition, ZAP images cannot be filtered out via the settings "Global Exclude URL" or the Session Properties for "Exclude from Proxy".
+Note: In order for this scanner to operate images cannot be filtered out via the settings "Global Exclude URL" or the Session Properties for "Exclude from Proxy".
 
 ## Open Redirect ##
 
 Open redirects are one of the OWASP 2010 Top Ten vulnerabilities. This check looks at user-supplied input in query string parameters and POST data to identify where open redirects might be possible. Open redirects occur when an application allows user-supplied input (e.g. http://nottrusted.com) to control an offsite redirect. This is generally a pretty accurate way to find where 301 or 302 redirects could be exploited by spammers or phishing attacks
+
+## PII Disclosure scanner ##
+
+PII is information like credit card number, SSN etc. This check currently reports only numbers which match credit card numbers and pass Luhn checksum, which gives high confidence, that this is a credit card number.
 
 ## HTTP Server Response Header Scanner ##
 
