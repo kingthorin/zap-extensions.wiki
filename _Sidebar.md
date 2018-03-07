@@ -41,6 +41,7 @@
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/script-share.png) [Community Scripts](HelpAddonsCommunityScriptsCommunityScripts)
     * [Custom Report](HelpAddonsCustomreportCustomreport)
     * [DOM XSS Active Scan Rule](HelpAddonsDomxssDomxss)
+      * [About](HelpAddonsDomxssAbout)
     * [Export Report](HelpAddonsExportreportExportreport)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/fhandler.png) [Form Handler](HelpAddonsFormhandlerFormHandlerHelp)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/ssl-lock.png) [HTTPS Info Add-on](HelpAddonsHttpsinfoHttpsinfo)
