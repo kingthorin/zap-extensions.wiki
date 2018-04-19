@@ -44,6 +44,8 @@
       * [About](HelpAddonsDomxssAbout)
     * [Export Report](HelpAddonsExportreportExportreport)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/fhandler.png) [Form Handler](HelpAddonsFormhandlerFormHandlerHelp)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/groovy.png) [Groovy Scripting](HelpAddonsGroovyIntro)
+      * [About](HelpAddonsGroovyAbout)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/ssl-lock.png) [HTTPS Info Add-on](HelpAddonsHttpsinfoHttpsinfo)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/openapi.png) [Open API Specification Support](HelpAddonsOpenapiOpenapi)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/pscan-alpha.png) [Passive Scan Rules - alpha](HelpAddonsPscanrulesAlphaPscanalpha)
