@@ -13,6 +13,8 @@
     * [Ajax Spider](AddOn_spiderAjax)
     * [Bean Shell](HelpAddonsBeanshellBeanshell)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/flags.png) [Context Alert Filters](HelpAddonsAlertFiltersAlertFilter)
+    * [CSP Scanner](HelpAddonsCspscannerCspscanner)
+      * [About](HelpAddonsCspscannerAbout)
     * [Diff](AddOn_diff)
     * [Getting Started Guide](AddOn_gettingStarted)
     * [Image Location and Privacy Scanner](HelpAddonsImagelocationscannerImagelocationscanner)
