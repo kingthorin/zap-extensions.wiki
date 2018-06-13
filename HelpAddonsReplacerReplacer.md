@@ -55,8 +55,8 @@ The new string that will replace the specified selection.
 
 If not set then the rule will not apply.
 
-### Advanced ###
+### Initiators tab ###
 
-If set then an additional tab will be show which allows you to specify which 'initiators' the rule should apply to. Each ZAP component which can send and receive messages is a separate initiator, so this gives you a very fine grain control over exactly when the rule should apply.
+Allows you to specify which 'initiators' the rule should apply to. Each ZAP component which can send and receive messages is a separate initiator, so this gives you a very fine grain control over exactly when the rule should apply.
 
 If you need even more control over when and how text should be replaced then you can use the ZAP Script Console which gives you complete control over the ZAP messages.
