@@ -68,6 +68,7 @@ Uses Subversion source code repository metadata to scan for files containing sou
 ## Source Code Disclosure - /WEB-INF ##
 
 Exploit the presence of an unprotected /WEB-INF folder to download and decompile Java classes, to disclose Java source code.
+**Note:** Currently not supported on Java 9 and above.
 
 ## SQL Injection - Hypersonic (Time Based) ##
 
