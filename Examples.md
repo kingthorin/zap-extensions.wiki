@@ -5,5 +5,5 @@ This project contains example templates to help you get started when developing 
     * [Simple scanner](https://github.com/zaproxy/zap-extensions/blob/alpha/src/org/zaproxy/zap/extension/pscanrulesAlpha/ExampleSimplePassiveScanner.java)
     * [File based rules scanner](https://github.com/zaproxy/zap-extensions/blob/alpha/src/org/zaproxy/zap/extension/pscanrulesAlpha/ExampleFilePassiveScanner.java)
   * Extension with:
-    * [Right click menu item](https://github.com/zaproxy/zap-extensions/tree/alpha//src/org/zaproxy/zap/extension/simpleExample/RightClickMsgMenu.java)
-    * [Top level menu item](https://github.com/zaproxy/zap-extensions/tree/alpha/src/org/zaproxy/zap/extension/simpleExample/ExtensionSimpleExample.java#L93)
+    * [Right click menu item](https://github.com/zaproxy/zap-extensions/tree/alpha/src/org/zaproxy/zap/extension/simpleexample/RightClickMsgMenu.java)
+    * [Top level menu item](https://github.com/zaproxy/zap-extensions/tree/alpha/src/org/zaproxy/zap/extension/simpleexample/ExtensionSimpleExample.java#L89)

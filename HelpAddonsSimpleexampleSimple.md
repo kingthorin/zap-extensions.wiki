@@ -1,6 +1,6 @@
 # Simple Example #
 
-This is a simple example add-on that you can copy and use as the basis of a new add-on that actuall does something useful.
+This is a simple example add-on that you can copy and use as the basis of a new add-on that actually does something useful.
 
 It provides:
 
@@ -15,6 +15,10 @@ A right click menu item that is enabled for messages.
 ## Status Panel ##
 
 A basic status panel.
+
+## ZAP API Component ##
+
+An API component that adds an action endpoint.
 
 ## Help file ##
 
