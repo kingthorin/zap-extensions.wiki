@@ -2,19 +2,32 @@
 
 The following alpha quality passive scan rules are included in this add-on:
 
-## ASP.NET ViewState Disclosure ##
+## An example passive scan rule which loads data from a file ##
 
-An ASP.NET ViewState was disclosed by the application/web server
-
-## ASP.NET ViewState Integrity ##
-
-The application does not use a Message Authentication Code (MAC) to protect the integrity of the ASP.NET ViewState, which can be tampered with by a malicious client
+This implements an example passive scan rule that loads strings from a file that the user can edit.
+For more details see: http://zaproxy.blogspot.co.uk/2014/04/hacking-zap-3-passive-scan-rules.html
 
 ## Base64 Disclosure ##
 
-Base64 encoded data was disclosed by the application/web server
+ *  **ASP.NET ViewState Disclosure:** An ASP.NET ViewState was disclosed by the application/web server
+ *  **ASP.NET ViewState Integrity:** The application does not use a Message Authentication Code (MAC) to protect the integrity of the ASP.NET ViewState, which can be tampered with by a malicious client
+ *  **Base64 Disclosure:** Base64 encoded data was disclosed by the application/web server
 
-## Missing Content Security Policy Header ##
+## Big Redirect Detected (Potential Sensitive Information Leak) ##
+
+This check predicts the size of various redirect type responses and generates an alert if the response is greater than the predicted size. A large redirect response may indicate that although a redirect has taken place the page actually contained content (which may reveal sensitive information, PII, etc).
+
+## Content Cacheability ##
+
+This scanner analyzes the cache control and pragma headers in HTTP traffic and resports on the cacheability of the requests from a RFC7234 point of view.
+
+Alerts generated:
+
+ *  **Non-Storable Content**
+ *  **Storable but Non-Cacheable Content**
+ *  **Storable and Cacheable Content**
+
+## Content Security Policy (CSP) Header Not Set ##
 
 This checks HTML response headers for the presence of a Content Security Policy header.
 By default this rule checks for the presence of the "Content-Security-Policy" header, and at the Low threshold also checks for the "X-Content-Security-Policy" and "X-WebKit-CSP" headers.
@@ -38,12 +51,7 @@ The current implementation looks at excessively permissive CORS headers.
 
 Passively scan responses for signatures that are indicative that Directory Browsing is possible.
 
-## Example File Passive Scanner ##
-
-This implements an example passive scan rule that loads strings from a file that the user can edit.
-For more details see: http://zaproxy.blogspot.co.uk/2014/04/hacking-zap-3-passive-scan-rules.html
-
-## Example Simple Passive Scanner ##
+## Example Passive Scanner: Denial of Service ##
 
 This implements a very simple example passive scan rule.
 For more details see: http://zaproxy.blogspot.co.uk/2014/04/hacking-zap-3-passive-scan-rules.html
@@ -53,9 +61,13 @@ For more details see: http://zaproxy.blogspot.co.uk/2014/04/hacking-zap-3-passiv
 Passively scan for password hashes disclosed by the web server.
 Various formats are including, including some formats such as MD4, MD5, and SHA\*, which are sometimes used for purposes other than to contain password hashes.
 
-## HeartBleed ##
+## Heartbleed OpenSSL Vulnerability (Indicative) ##
 
 Passively scans for HTTP header responses that may indicate that the server is vulnerable to the critical HeartBleed OpenSSL vulnerability.
+
+## HTTP Server Response Header Scanner ##
+
+This checks response headers for the presence of a server header that contains version details. At LOW Threshold will raise an alert based on presence of the header field whether or not a version string is detected.
 
 ## HTTP to HTTPS Insecure Transition in Form Post ##
 
@@ -64,6 +76,12 @@ This check looks for insecure HTTP pages that host HTTPS forms. The issue is tha
 ## HTTPS to HTTP Insecure Transition in Form Post ##
 
 This check identifies secure HTTPS pages that host insecure HTTP forms. The issue is that a secure page is transitioning to an insecure page when data is uploaded through a form. The user may think they're submitting data to a secure page when in fact they are not.
+
+## In Page Banner Information Leak ##
+
+Analyzes response body content for the presence of web or application server banners (when the responses have error status codes).
+If the Threshold is Low then status 200 - Ok responses are analyzed as well.
+The presence of such banners may facilitate more targeted attacks against known vulnerabilities.
 
 ## Insecure Component ##
 
@@ -102,15 +120,15 @@ WordPress
 
 ## Open Redirect ##
 
-Open redirects are one of the OWASP 2010 Top Ten vulnerabilities. This check looks at user-supplied input in query string parameters and POST data to identify where open redirects might be possible. Open redirects occur when an application allows user-supplied input (e.g. http://nottrusted.com) to control an offsite redirect. This is generally a pretty accurate way to find where 301 or 302 redirects could be exploited by spammers or phishing attacks
+Open redirects are one of the OWASP 2010 Top Ten vulnerabilities. This check looks at user-supplied input in query string parameters and POST data to identify where open redirects might be possible. Open redirects occur when an application allows user-supplied input (e.g. http://nottrusted.com) to control an offsite redirect. This is generally a pretty accurate way to find where 301 or 302 redirects could be exploited by spammers or phishing attacks.
 
 ## PII Disclosure scanner ##
 
 PII is information like credit card number, SSN etc. This check currently reports only numbers which match credit card numbers and pass Luhn checksum, which gives high confidence, that this is a credit card number.
 
-## HTTP Server Response Header Scanner ##
+## Retrieved from Cache ##
 
-This checks response headers for the presence of a server header that contains version details. At LOW Threshold will raise an alert based on presence of the header field whether or not a version string is detected.
+This scanner detect content that has been served from a shared cache.
 
 ## Reverse Tabnabbing ##
 
@@ -118,6 +136,10 @@ This checks to see if any links use a target attribute without using both of the
 By default this rule will ignore all links that are in the same context as the page. At the LOW threshold it will only ignore links that are on the same host.
 At HIGH threshold it will only report links that use the "\_blank" target.
 You can specify a comma separated list of URL regex patterns using the `rules.domains.trusted` parameter via the Options 'Rule configuration' panel. Any link URL that matches one of these patterns will be considered to be in a trusted domain and will therefore not be reported.
+
+## Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s) ##
+
+This checks response headers for the presence of X-Powered-By details.
 
 ## Source Code Disclosure ##
 
@@ -140,37 +162,29 @@ This scanner checks HTTPS responses for the presence of a HTTP Strict Transport 
 
 A timestamp was disclosed by the application/web server
 
-## User Controllable HTML Element Attribute (Potential XSS) ##
-
-This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
-
 ## User Controllable Charset ##
 
 This check looks at user-supplied input in query string parameters and POST data to identify where Content-Type or meta tag charset declarations might be user-controlled. Such charset declarations should always be declared by the application. If an attacker can control the response charset, they could manipulate the HTML to perform XSS or other attacks.
+
+## User Controllable HTML Element Attribute (Potential XSS) ##
+
+This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
 
 ## User Controllable Javascript Event (XSS) ##
 
 This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
 
-## User Controllable Javascript Property (XSS) ##
-
-This check looks at user-supplied input in query string parameters and POST data to identify where URL's in certain javascript properties (e.g. createElement src) might becontrolled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
-
 ## Username Hash Found ##
 
 If any context contains defined users this scanner checks all responses for the presence of hashed values representing those usernames. Discovery of any such value may represent an Insecure Direct Object Reference (IDOR) vulnerability. Alerts are only raised as informational items as further manual testing is required in order to confirm and assess impact.
 
-## X-Powered-By Header Information Leak ##
+## X-AspNet-Version Response Header Scanner ##
 
-This checks response headers for the presence of X-Powered-By details.
+This checks response headers for the presence of X-AspNet-Version/X-AspNetMvc-Version details.
 
 ## X-Backend-Server Header Information Leak ##
 
 This checks response headers for the presence of X-Backend-Server details.
-
-## Big Redirect ##
-
-This check predicts the size of various redirect type responses and generates an alert if the response is greater than the predicted size. A large redirect response may indicate that although a redirect has taken place the page actually contained content (which may reveal sensitive information, PII, etc).
 
 ## X-ChromeLogger-Data Header Information Leak ##
 
@@ -179,7 +193,3 @@ This checks response headers for the presence of X-ChromeLogger-Data or X-Chrome
 ## X-Debug-Token Information Leak ##
 
 This checks response headers for the presence of X-Debug-Token and X-Debug-Token-Link details. Which indicates the use/exposure of Symfony's Profiler. Symfony's Profiler provides access to a significant amount of information of interest to malicious individuals and Security Testers.
-
-## X-AspNet-Version/X-AspNetMvc-Version Header Information Leak ##
-
-This checks response headers for the presence of X-AspNet-Version/X-AspNetMvc-Version details.
