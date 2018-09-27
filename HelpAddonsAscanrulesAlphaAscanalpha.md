@@ -25,6 +25,10 @@ Tests to see if the Error Logging Modules and Handlers (elmah.axd) HTTP Module i
 
 The ELMAH scanner targets Microsoft based technologies: IIS, Windows, ASP, and MSSQL.
 
+## .env Information Leak ##
+
+Checks for web accessible .env files which may leak sensitive information (such as usernames, passwords, API or APP keys, etc).
+
 ## Example Active Scanner: Denial of Service ##
 
 This implements a very simple example active scan rule.
