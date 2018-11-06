@@ -27,6 +27,8 @@ As a whole, in order to fully perform access control testing for a web applicati
  *  an ‘attack’ is performed by ZAP by trying to access every URL of the web-app from the perspective of every user;
  *  in the corresponding Status Tab, the results are displayed, showing which pages were accessed successfully by which users and marking the cases where the access rules where not followed.
 
+**Note:** Access control testing is not allowed in `Safe` mode nor `Protected` if the context is not in scope.
+
 ## See also ##
 
 <table> 
