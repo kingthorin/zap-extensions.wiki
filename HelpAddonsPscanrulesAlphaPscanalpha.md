@@ -158,6 +158,8 @@ This scanner checks HTTPS responses for the presence of a HTTP Strict Transport 
  *  **Strict-Transport-Security Max-Age Malformed (Non-compliant with Spec):**  If the response is HTTPS and the HSTS header is present, but there are quotes preceding the max-age directive (quotes are allowed around the max-age value, but not around the directive itself).
  *  **Strict-Transport-Security Malformed Content (Non-compliant with Spec):**  If the response is HTTPS and a HSTS header is present, but there is some unexpected content (such as curly quotes). The expectation is that the content be printable ASCII.
 
+Redirects to HTTPS URLs on the same domain will only be reported at Low threshold.
+
 ## Timestamp Disclosure ##
 
 A timestamp was disclosed by the application/web server
