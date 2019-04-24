@@ -1,11 +1,10 @@
 # Technology Detection Using Wappalyzer #
 
-The Technology Detection add-on uses the Wappalyzer (http://wappalyzer.com/) rules to detect the technologies used by applications.
+The Technology Detection add-on uses the Wappalyzer rules to detect the technologies used by applications.
 
 It works in a very similar way to the Wappalyzer browser add-ons with the following exceptions:
 
  *  It does not use the 'Global JavaScript variables' as these are difficult to test without a 'full' browser
- *  It does not not show the versions - this is still todo
  *  It does not not show the confidence - this is still todo
  *  It allows you to see the 'evidence' used to detect the technologies
 
@@ -21,7 +20,7 @@ Selecting a regex will switch to the 'Search' tab and search through the history
  <tbody>
   <tr> 
    <td>&nbsp;&nbsp;&nbsp;&nbsp;</td> 
-   <td><a href="http://wappalyzer.com/" rel="nofollow">http://wappalyzer.com/</a></td> 
+   <td><a href="https://www.wappalyzer.com/" rel="nofollow">https://www.wappalyzer.com/</a></td> 
    <td>The Wappalyzer Homepage</td>
   </tr> 
   <tr> 
