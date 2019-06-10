@@ -38,15 +38,6 @@ If a "Content-Security-Policy-Report-Only" header is found on a response an INFO
 
 This check looks at user-supplied input in query string parameters and POST data to identify where cookie parameters might be controlled. This is called a cookie poisoning attack, and becomes exploitable when an attacker can manipulate the cookie in various ways. In some cases this will not be exploitable, however, allowing URL parameters to set cookie values is generally considered a bug.
 
-## Cookie Without SameSite Attribute ##
-
-This reports any cookies that do not have the SameSite attribute or that do not have a recognised valid value for that attribute.
-
-## Cross Domain Misconfiguration ##
-
-Passively scan responses for Cross Domain MisConfigurations, which relax the Same Origin Policy in the web browser, for instance.
-The current implementation looks at excessively permissive CORS headers.
-
 ## Directory Browsing ##
 
 Passively scan responses for signatures that are indicative that Directory Browsing is possible.
@@ -55,6 +46,10 @@ Passively scan responses for signatures that are indicative that Directory Brows
 
 This implements a very simple example passive scan rule.
 For more details see: http://zaproxy.blogspot.co.uk/2014/04/hacking-zap-3-passive-scan-rules.html
+
+## Feature Policy Header Not Set ##
+
+This scanner checks the HTTP response headers (on HTML and JavaScript responses) for inclusion of a "Feature-Policy" header, and alerts if one is not found.
 
 ## Hash Disclosure ##
 
@@ -137,10 +132,6 @@ By default this rule will ignore all links that are in the same context as the p
 At HIGH threshold it will only report links that use the "\_blank" target.
 You can specify a comma separated list of URL regex patterns using the `rules.domains.trusted` parameter via the Options 'Rule configuration' panel. Any link URL that matches one of these patterns will be considered to be in a trusted domain and will therefore not be reported.
 
-## Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s) ##
-
-This checks response headers for the presence of X-Powered-By details.
-
 ## Source Code Disclosure ##
 
 Application Source Code was disclosed by the web server
@@ -160,10 +151,6 @@ This scanner checks HTTPS responses for the presence of a HTTP Strict Transport 
 
 Redirects to HTTPS URLs on the same domain will only be reported at Low threshold.
 
-## Timestamp Disclosure ##
-
-A timestamp was disclosed by the application/web server
-
 ## User Controllable Charset ##
 
 This check looks at user-supplied input in query string parameters and POST data to identify where Content-Type or meta tag charset declarations might be user-controlled. Such charset declarations should always be declared by the application. If an attacker can control the response charset, they could manipulate the HTML to perform XSS or other attacks.
@@ -176,14 +163,6 @@ This check looks at user-supplied input in query string parameters and POST data
 
 This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
 
-## Username Hash Found ##
-
-If any context contains defined users this scanner checks all responses for the presence of hashed values representing those usernames. Discovery of any such value may represent an Insecure Direct Object Reference (IDOR) vulnerability. Alerts are only raised as informational items as further manual testing is required in order to confirm and assess impact.
-
-## X-AspNet-Version Response Header Scanner ##
-
-This checks response headers for the presence of X-AspNet-Version/X-AspNetMvc-Version details.
-
 ## X-Backend-Server Header Information Leak ##
 
 This checks response headers for the presence of X-Backend-Server details.
@@ -191,7 +170,3 @@ This checks response headers for the presence of X-Backend-Server details.
 ## X-ChromeLogger-Data Header Information Leak ##
 
 This checks response headers for the presence of X-ChromeLogger-Data or X-ChromePhp-Data details.
-
-## X-Debug-Token Information Leak ##
-
-This checks response headers for the presence of X-Debug-Token and X-Debug-Token-Link details. Which indicates the use/exposure of Symfony's Profiler. Symfony's Profiler provides access to a significant amount of information of interest to malicious individuals and Security Testers.

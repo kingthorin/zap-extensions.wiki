@@ -65,11 +65,6 @@ Only analyzes responses that are text based (HTML, JS, JSON, XML, etc), in order
 
 Uses Subversion source code repository metadata to scan for files containing source code on the web server.
 
-## Source Code Disclosure - /WEB-INF ##
-
-Exploit the presence of an unprotected /WEB-INF folder to download and decompile Java classes, to disclose Java source code.
-**Note:** Currently not supported on Java 9 and above.
-
 ## SQL Injection - Hypersonic (Time Based) ##
 
 This scanner uses Hypersonic-specific SQL syntax to attempt to induce time delays in the SQL statement called by the page.

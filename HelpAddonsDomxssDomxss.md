@@ -3,9 +3,9 @@
 An Active Scan rule for detecting DOM XSS vulnerabilities.
 
 It launches browser windows and sends attack payloads to all of the relevant DOM elements.
-As it launches browser windows it is not suitable for headless environments, and will take significantly longer than other (non browser based) rules.
+As it launches browser windows it will take significantly longer than other (non browser based) rules.
 
-This version only supports Firefox.
+This version only supports Firefox. It can be run with GUI or headless (default), it can be changed with the rule `rules.domxss.browserid`, via the Options 'Rule configuration' panel, with values `firefox` and `firefox-headless`, respectively.
 Future versions may support other browsers.
 
 The following Attack Strengths are supported, and related directly to the number of attack payloads used for URL fragment injections (eg: http://example.com/index.html?foo=bar\#injection):

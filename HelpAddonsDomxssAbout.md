@@ -2,13 +2,18 @@
 
 ## Source Code ##
 
-https://github.com/zaproxy/zap-extensions/tree/alpha/src/org/zaproxy/zap/extension/domxss
+https://github.com/zaproxy/zap-extensions/tree/master/addOns/domxss
 
 ## Authors ##
 
 Aabha Biyani, and the ZAP Dev Team
 
 ## History ##
+
+### Version 8 - 2019-06-07 ###
+
+ *  Run with Firefox headless by default (Issue 3866).
+ *  Depend on newer version of Selenium add-on.
 
 ### Version 7 ###
 
