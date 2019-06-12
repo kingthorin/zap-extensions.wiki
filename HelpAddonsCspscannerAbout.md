@@ -2,7 +2,7 @@
 
 ## Source Code ##
 
-https://github.com/zaproxy/zap-extensions/tree/alpha/src/org/zaproxy/zap/extension/cspscanner
+https://github.com/zaproxy/zap-extensions/tree/ab063036b75e100cc9f0fd57c4a9da1f611a2536/addOns/cspscanner
 https://github.com/shapesecurity/salvation
 
 ## Authors ##

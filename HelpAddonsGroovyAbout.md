@@ -2,7 +2,7 @@
 
 ## Source Code ##
 
-https://github.com/zaproxy/zap-extensions/tree/master/src/org/zaproxy/zap/extension/groovy
+https://github.com/zaproxy/zap-extensions/tree/master/addOns/groovy
 
 ## Authors ##
 

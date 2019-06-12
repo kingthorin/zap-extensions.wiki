@@ -29,4 +29,4 @@ ZAP now allows the user to specify the default font size, which doesnt work if f
 
 Add-ons should typically _not_ set the font size.
 
-If there is a need to set the font size or style then the [org.zaproxy.zap.view.FontUtils](https://github.com/zaproxy/zaproxy/blob/develop/src/org/zaproxy/zap/utils/FontUtils.java) static methods should be used.
+If there is a need to set the font size or style then the [org.zaproxy.zap.view.FontUtils](https://github.com/zaproxy/zaproxy/blob/develop/zap/src/main/java/org/zaproxy/zap/utils/FontUtils.java) static methods should be used.

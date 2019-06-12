@@ -2,7 +2,7 @@
 
 ## Source Code ##
 
-https://github.com/zaproxy/zap-extensions/tree/alpha/src/org/zaproxy/zap/extension/simpleexample
+https://github.com/zaproxy/zap-extensions/tree/master/addOns/simpleexample
 
 ## Authors ##
 
