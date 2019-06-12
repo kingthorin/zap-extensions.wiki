@@ -10,6 +10,10 @@ Aabha Biyani, and the ZAP Dev Team
 
 ## History ##
 
+### Version 9 - 2019-06-12 ###
+
+ *  Use default browser when no browser is specified in the configuration rule.
+
 ### Version 8 - 2019-06-07 ###
 
  *  Run with Firefox headless by default (Issue 3866).
