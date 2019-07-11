@@ -59,11 +59,14 @@ Post 2.5.0 you can change the length of time used for the attack by changing the
 ## Source Code Disclosure - CVE-2012-1823 ##
 
 Exploit CVE-2012-1823 to disclose server-side PHP source code on a PHP-CGI based web server.
-Only analyzes responses that are text based (HTML, JS, JSON, XML, etc), in order to avoid false positives which may occur with image or other binary content.
+Only analyzes responses that are text based (HTML, JSON, XML, etc), in order to avoid false positives which may occur with image or other binary content.
+JavaScript responses are only anaylzed when a LOW alert threshold is set.
 
 ## Source Code Disclosure - SVN ##
 
 Uses Subversion source code repository metadata to scan for files containing source code on the web server.
+At LOW alert threshold the rule will require less evidence to identify potential code, which could result in more false positives.
+
 
 ## SQL Injection - Hypersonic (Time Based) ##
 
