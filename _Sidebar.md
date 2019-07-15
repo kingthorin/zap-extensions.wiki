@@ -30,7 +30,7 @@
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/ruby.png) [Ruby Scripting](HelpAddonsJrubyJruby)
     * [Script Console](AddOn_scripts)
     * [Tips and Tricks](AddOn_tips)
-    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/language.png)[Token generation and analysis](AddOn_tokengen)
+    * ![](https://github.com/zaproxy/zap-extensions/wiki/images/barcode.png)[Token generation and analysis](AddOn_tokengen)
       * [Options](HelpAddonsTokengenOptions)
       * [Tab](HelpAddonsTokengenTokengen)
     * [Zest](AddOn_zest)
