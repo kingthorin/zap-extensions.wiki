@@ -6,7 +6,7 @@ The add-on will automatically detect any Open API definitions and spider them as
 
 ## UI ##
 
-2 menu items are added to the Tools menu:
+2 menu items are added to the Import menu:
 
  *  Import an Open API definition from the local file system
  *  Import an Open API definition from a URL
