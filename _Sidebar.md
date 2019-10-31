@@ -47,6 +47,7 @@
     * [Bug Tracker](HelpAddonsBugtrackerBugtracker)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/codedx.png) [Code Dx](HelpAddonsCodedxCodedx)
     * ![](https://github.com/zaproxy/zap-extensions/wiki/images/script-share.png) [Community Scripts](HelpAddonsCommunityScriptsCommunityScripts)
+    * [Custom Payloads](HelpAddonsCustompayloadsCustompayloads)
     * [Custom Report](HelpAddonsCustomreportCustomreport)
     * [DOM XSS Active Scan Rule](HelpAddonsDomxssDomxss)
       * [About](HelpAddonsDomxssAbout)
