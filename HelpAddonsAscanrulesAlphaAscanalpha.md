@@ -98,6 +98,12 @@ The trace.axd scanner targets Microsoft based technologies: IIS, Windows, ASP, a
 ## User Agent Fuzzer ##
 
 This active scanner checks for differences in response based on fuzzed User Agent (eg. mobile sites, access as a Search Engine Crawler). The scanner compares the response statuscode and the hashcode of the response body with the original response.
+**Note:** If the Custom Payloads addon is installed you can add your own User Agent strings (payloads) in the Custom Payloads options panel.
+
+## XSLT Injection Scanner ##
+
+This active scanner checks for certain responses induced by injecting XSL transformations.
+It attempts to obtain those responses with payloads which may induce: error responses, disclosure of library/framework vendor name, remote port scanning, or command execution.
 
 
 [Hacking ZAP Part 4_ Active Scan Rules.]: http://zaproxy.blogspot.co.uk/2014/04/hacking-zap-4-active-scan-rules.html
