@@ -1,40 +1,52 @@
-# Open API Specification Support #
+# OpenAPI Specification Support #
 
-This add-on allows you to spider and import OpenAPI (Swagger) definitions (versions 1.2 and 2.0).
+This add-on allows you to spider and import OpenAPI (Swagger) definitions, versions 1.2, 2.0, and 3.0.
 
-The add-on will automatically detect any Open API definitions and spider them as long as they are in scope.
+The add-on will automatically detect any OpenAPI definitions and spider them as long as they are in scope.
 
 ## UI ##
 
 2 menu items are added to the Import menu:
 
- *  Import an Open API definition from the local file system
- *  Import an Open API definition from a URL
+ *  Import an OpenAPI definition from the local file system
+ *  Import an OpenAPI definition from a URL
 
-The URL Import dialog supports an optional additional field that allows you to override the Host (and port) in the definition with an alternative one that you supply.
-This option is not provided for the file import as it's easy to change a local file to use a different host.
+Both dialogues allow to override the server URL present in the OpenAPI definition (or specify one if not present) through the Target URL field.
+
+### Target URL Format ###
+
+The Target URL has the following format:
+`scheme://authority/path`
+with all URI components optional. Note: while all URI components are optional the scheme and authority become mandatory when not importing from URL and the definition does not specify them (for example, it has no servers or schemes).
+Following some examples, overriding:
+
+ *  The authority and path: `localhost/api/`
+ *  Just the scheme: `https://`
+ *  Just the authority: `qa.example.com:9090`
+ *  Just the path: `/dev/v3/`
 
 ## API ##
 
 The following operations are added to the API:
 
- *  ACTION importFile (file)
+ *  ACTION importFile (file, target)
  *  ACTION importUrl (url, hostOverride)
 
-The definitions will be imported synchronously and any warnings will be returned.
+Both `target` and `hostOverride` support the `Target URL` format explained earlier. The definitions will be imported synchronously and any warnings will be returned.
 
 ## Command Line ##
 
 The following Command Line options are added:
 
- *  \-openapifile <filename> : Import an Open API definition from the specified file name
- *  \-openapiurl <url> : Import an Open API definition from the specified URL
+ *  \-openapifile <filename> : Imports an OpenAPI definition from the specified file name
+ *  \-openapiurl <url> : Imports an OpenAPI definition from the specified URL
+ *  \-openapitargeturl <url> : The Target URL, to override the server URL present in the OpenAPI definition
 
 The definitions will be imported synchronously and any warnings will be displayed on the command line.
 
 ## User Specified Values ##
 
-Default values are used when importing Open API definitions.
+Default values are used when importing OpenAPI definitions.
 These can be overridden using the Form Handler add-on which allows you to specify your own values.
 In most cases these will be simple values (like strings and integers) but in some cases you may need to specify structured values, e.g.
 
