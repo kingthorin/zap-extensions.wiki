@@ -1,11 +1,1 @@
-# Python Scripting #
-
-The Python Scripting add-on allow you to integrate Python scripts in ZAP.
-
-When you create a new script you will be given the option to use Python, as well as the option to choose from various Python templates.
-
-Python Scripting is configured using the [Options Jython screen][].
-
-
-
-[Options Jython screen]: HelpAddonsJythonOptions
+[This content has been moved to the new OWASP ZAP site.](https://www.zaproxy.org/docs/desktop/addons/python-scripting/)

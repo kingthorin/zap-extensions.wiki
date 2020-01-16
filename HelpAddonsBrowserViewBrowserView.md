@@ -1,5 +1,1 @@
-# Browser View #
-
-The Browser View add-on adds the option to render HTML responses like a browser.
-
-It can be selected via the Response tab toolbar.
+[This content has been moved to the new OWASP ZAP site.](https://www.zaproxy.org/docs/desktop/addons/browser-view/)

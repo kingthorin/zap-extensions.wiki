@@ -1,10 +1,1 @@
-# Fuzzdb files #
-
-[Fuzzdb](https://github.com/fuzzdb-project/fuzzdb) is an open source collection of
-  * Predictable Resource Locations
-  * Attack patterns
-  * Response Analysis
-  * Other useful stuff
-  * Documentation
-
-This add-on is a package of the latest fuzzdb version and installs all of the fuzzdb into a standard location so that they can be easily used by the ZAP fuzzer.
+[This content has been moved to the new OWASP ZAP site.](https://www.zaproxy.org/docs/desktop/addons/fuzzdb-files/)
