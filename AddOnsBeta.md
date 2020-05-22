@@ -19,4 +19,4 @@ They will typically:
     * Medium: up to around 12 requests / param / page
     * High: up to around 24 requests / param / page
     * Insane: whatever ;)
-    * Page level rules should equate to ~ 6 params (eg up to around 36 requests / page, etc)
+    * Page level rules should equate to ~ 6 params at Low strength (eg up to around 36 requests / page, etc)
