@@ -18,7 +18,7 @@ Where
   * _status_ is one of "alpha", "beta", "release"
   * _version_ is the version of the add-on, an integer which increments on each release or a semantic version
 
-Add-ons are jar (zip) files and must contain a file called [ZapAddOn.xml](https://github.com/zaproxy/zap-extensions/blob/master/docs/ZapAddOn.xml) at the top level.
+Add-ons are jar (zip) files and must contain a file called [ZapAddOn.xml](https://github.com/zaproxy/zap-extensions/blob/main/docs/ZapAddOn.xml) at the top level.
 
 This file defines the contents of the add-on and is used by ZAP to dynamically load and unload it.
 
@@ -53,7 +53,7 @@ While the example shows just the directories for Java source code it's possible 
 ### Home Files
 These files will be installed in the right places in the same directory structure under the user's ZAP home directory.
 
-See the [fuzzdb](https://github.com/zaproxy/zap-extensions/tree/master/addOns/fuzzdb) add-on for a good example.
+See the [fuzzdb](https://github.com/zaproxy/zap-extensions/tree/main/addOns/fuzzdb) add-on for a good example.
 
 ### Adding a New Add-on
 
