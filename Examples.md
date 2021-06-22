@@ -5,6 +5,6 @@ This project contains example templates to help you get started when developing 
     * [Simple scanner](https://github.com/zaproxy/zap-extensions/blob/main/addOns/pscanrulesAlpha/src/main/java/org/zaproxy/zap/extension/pscanrulesAlpha/ExampleSimplePassiveScanRule.java)
     * [File based rules scanner](https://github.com/zaproxy/zap-extensions/blob/main/addOns/pscanrulesAlpha/src/main/java/org/zaproxy/zap/extension/pscanrulesAlpha/ExampleFilePassiveScanRule.java)
   * Extension with:
-    * [An API](https://github.com/zaproxy/zap-extensions/blob/main/addOns/simpleexample/src/main/java/org/zaproxy/zap/extension/simpleexample/SimpleExampleAPI.java) ([hooked to the add-on](https://github.com/zaproxy/zap-extensions/blob/main/addOns/simpleexample/src/main/java/org/zaproxy/zap/extension/simpleexample/ExtensionSimpleExample.java#L84-L85))
-    * [Right click menu item](https://github.com/zaproxy/zap-extensions/tree/main/addOns/simpleexample/src/main/java/org/zaproxy/zap/extension/simpleexample/RightClickMsgMenu.java)
-    * [Top level menu item](https://github.com/zaproxy/zap-extensions/tree/main/addOns/simpleexample/src/main/java/org/zaproxy/zap/extension/simpleexample/ExtensionSimpleExample.java#L89)
+    * [An API](https://github.com/zaproxy/zap-extensions/blob/main/addOns/simpleexample/src/main/java/org/zaproxy/addon/simpleexample/SimpleExampleAPI.java) ([hooked to the add-on](https://github.com/zaproxy/zap-extensions/blob/main/addOns/simpleexample/src/main/java/org/zaproxy/addon/simpleexample/ExtensionSimpleExample.java#L84-L85))
+    * [Right click menu item](https://github.com/zaproxy/zap-extensions/blob/main/addOns/simpleexample/src/main/java/org/zaproxy/addon/simpleexample/RightClickMsgMenu.java)
+    * [Top level menu item](https://github.com/zaproxy/zap-extensions/blob/main/addOns/simpleexample/src/main/java/org/zaproxy/addon/simpleexample/ExtensionSimpleExample.java#L89)
