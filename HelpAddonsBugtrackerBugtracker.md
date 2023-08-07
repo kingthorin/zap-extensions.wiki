@@ -1,1 +1,1 @@
-[This content has been moved to the new OWASP ZAP site.](https://www.zaproxy.org/docs/desktop/addons/bug-tracker/)
+[This content has been moved to the new ZAP site.](https://www.zaproxy.org/docs/desktop/addons/bug-tracker/)

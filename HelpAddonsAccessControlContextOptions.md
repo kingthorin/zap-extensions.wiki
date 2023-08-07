@@ -1,1 +1,1 @@
-[This content has been moved to the new OWASP ZAP site.](https://www.zaproxy.org/docs/desktop/addons/access-control-testing/contextoptions/)
+[This content has been moved to the new ZAP site.](https://www.zaproxy.org/docs/desktop/addons/access-control-testing/contextoptions/)

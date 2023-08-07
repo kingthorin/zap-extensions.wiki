@@ -1,6 +1,6 @@
 # Core Language Files #
 
-Translations of the core language files c/o https://crowdin.com/project/owasp-zap \- if you would like to help translate ZAP you can sign up to Crowdin and start translating straight away!
+Translations of the core language files c/o https://crowdin.com/project/zaproxy \- if you would like to help translate ZAP you can sign up to Crowdin and start translating straight away!
 
 You can change the language ZAP uses via the Options Language panel.
 
